@@ -1,0 +1,33 @@
+# OctoFit Tracker - Python Requirements
+# Data processing and utilities for the OCtoFit application
+
+# Web framework and API
+Flask==2.3.3
+Flask-CORS==4.0.0
+
+# Database and ORM
+pymongo==4.5.0
+mongoengine==0.27.0
+
+# Data validation and serialization
+marshmallow==3.20.1
+pydantic==2.3.0
+
+# Environment and configuration
+python-dotenv==1.0.0
+
+# Utilities
+requests==2.31.0
+python-dateutil==2.8.2
+
+# Testing
+pytest==7.4.2
+pytest-cov==4.1.0
+
+# Code quality
+black==23.9.1
+flake8==6.1.0
+pylint==2.17.5
+
+# Development
+ipython==8.15.0
